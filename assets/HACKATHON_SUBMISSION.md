@@ -10,7 +10,7 @@
 **Logo:** [`assets/examaccess-logo.svg`](./examaccess-logo.svg) / [`assets/examaccess-logo.png`](./examaccess-logo.png)
 
 **Contributing Team Members:**
-- `[Add Team Member Name / Devpost Handle]` — Full-stack engineering, deterministic accessibility engine, UI/UX design, Playwright + axe-core verification
+- `Bhushan Baskar` — Full-stack engineering, deterministic accessibility engine, UI/UX design, Playwright + axe-core verification
 
 ---
 
