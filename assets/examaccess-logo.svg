@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="examaccess-logo-title">
+  <title id="examaccess-logo-title">ExamAccess Logo</title>
+  <rect width="256" height="256" rx="48" fill="#1E3A8A" />
+  <rect x="44" y="34" width="136" height="176" rx="14" fill="#FAF9F6" />
+  <path d="M144 34v34a10 10 0 0 0 10 10h26" fill="none" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="68" y1="84" x2="148" y2="84" stroke="#1E3A8A" stroke-width="10" stroke-linecap="round" />
+  <line x1="68" y1="114" x2="152" y2="114" stroke="#475569" stroke-width="8" stroke-linecap="round" />
+  <line x1="68" y1="142" x2="132" y2="142" stroke="#475569" stroke-width="8" stroke-linecap="round" />
+  <line x1="68" y1="170" x2="118" y2="170" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+  <circle cx="176" cy="176" r="46" fill="#047857" stroke="#1E3A8A" stroke-width="8" />
+  <path d="M156 176l14 14 28-30" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

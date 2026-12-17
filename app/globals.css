@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #faf9f6;
+  --fg: #111827;
+  --card: #ffffff;
+  --card-fg: #111827;
+  --muted: #f3f2ee;
+  --muted-fg: #374151;
+  --border: #e2e0d8;
+  --primary: #1e3a8a;
+  --primary-fg: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-fg: #0f172a;
+  --destructive: #b91c1c;
+  --destructive-fg: #ffffff;
+  --focus-ring: #1e3a8a;
+}
+
+.dark {
+  --bg: #0b0f17;
+  --fg: #f3f4f6;
+  --card: #111827;
+  --card-fg: #f9fafb;
+  --muted: #1f2937;
+  --muted-fg: #d1d5db;
+  --border: #334155;
+  --primary: #1d4ed8;
+  --primary-fg: #ffffff;
+  --secondary: #1e293b;
+  --secondary-fg: #f1f5f9;
+  --destructive: #dc2626;
+  --destructive-fg: #ffffff;
+  --focus-ring: #60a5fa;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-fg);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-fg);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-fg);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-fg);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
